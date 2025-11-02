@@ -1,0 +1,28 @@
+/* The @tailwind directives have been removed from this file.
+   Styling is now handled by the Tailwind CSS CDN script included in index.html. */
+
+/* Custom Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #d7c7b7; /* retro-bg */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #4a5a67; /* retro-ui */
+  border-radius: 20px;
+  border: 3px solid #d7c7b7; /* retro-bg */
+}
+
+/* Dark theme scrollbar */
+html.dark ::-webkit-scrollbar-track {
+  background: #2a2a2a; /* dark-bg */
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background-color: #5a5a5a; /* dark-ui */
+  border: 3px solid #2a2a2a; /* dark-bg */
+}

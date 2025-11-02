@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges' fill='%234a5a67'%3E%3Crect x='1' y='1' width='1' height='4' /%3E%3Crect x='2' y='1' width='1' height='1' /%3E%3Crect x='3' y='2' width='1' height='1' /%3E%3Crect x='2' y='3' width='1' height='1' /%3E%3Crect x='4' y='1' width='2' height='1' /%3E%3Crect x='5' y='2' width='1' height='1' /%3E%3Crect x='4' y='3' width='1' height='1' /%3E%3Crect x='4' y='4' width='2' height='1' /%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlayZone 2.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['VT323', 'monospace'],
+            },
+            colors: {
+              'retro-bg': '#d7c7b7',
+              'retro-text': '#4a5a67',
+              'retro-border': '#4a5a67',
+              'retro-ui': '#4a5a67',
+              'retro-ui-text': '#d7c7b7',
+              'retro-accent': '#f26d7d',
+              
+              'dark-bg': '#2a2a2a',
+              'dark-text': '#b0b0b0',
+              'dark-border': '#5a5a5a',
+              'dark-ui': '#5a5a5a',
+              'dark-ui-text': '#d7c7b7',
+              'dark-accent': '#ff8a80',
+            },
+            boxShadow: {
+              'glow-light': '0 0 15px rgba(242, 109, 125, 0.7)',
+              'glow-dark': '0 0 15px rgba(255, 138, 128, 0.7)',
+            }
+          },
+        },
+      }
+    </script>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#d7c7b7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.548.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-retro-bg text-retro-text dark:bg-dark-bg dark:text-dark-text transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
